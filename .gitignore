@@ -1,0 +1,42 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# 编译输出
+x64/
+Debug/
+Release/
+Win32/
+x86/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tlog
+*.recipe
+
+# OpenCV 构建缓存
+OpenCVCa.e88dc87a/
+
+# 图片数据（标定图像不上传，用户自行准备）
+picture/left/
+picture/right/
+picture/StereoCalibrInfo/
+
+# 标定输出文件
+*.yml
+*.png
+!README_images/*.png
+
+# Windows 缩略图缓存
+Thumbs.db
+ehthumbs.db
+Desktop.ini
